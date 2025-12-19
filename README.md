@@ -35,6 +35,7 @@
 ```bash
 # 0. 사전 준비
 - Node.js v18 이상
+- VSCode
 - Git
 
 # 1. 프로젝트 클론
@@ -264,16 +265,16 @@ SMTP_FROM=""
 
 ### 클래스
 
-| Method | Endpoint                      | 설명              |
-| ------ | ----------------------------- | ----------------- |
-| GET    | /api/classes                  | 클래스 목록       |
-| POST   | /api/classes                  | 클래스 생성       |
-| GET    | /api/classes/:id              | 클래스 상세       |
-| PUT    | /api/classes/:id              | 클래스 수정       |
-| POST   | /api/classes/:id/seats        | 좌석 설정         |
-| PUT    | /api/classes/:id/seats/:seatId | 좌석 배정/해제    |
-| DELETE | /api/classes/:id/withdraw     | 학생 수강 철회    |
-| POST   | /api/classes/:id/reset-period | 기간 초기화       |
+| Method | Endpoint                       | 설명           |
+| ------ | ------------------------------ | -------------- |
+| GET    | /api/classes                   | 클래스 목록    |
+| POST   | /api/classes                   | 클래스 생성    |
+| GET    | /api/classes/:id               | 클래스 상세    |
+| PUT    | /api/classes/:id               | 클래스 수정    |
+| POST   | /api/classes/:id/seats         | 좌석 설정      |
+| PUT    | /api/classes/:id/seats/:seatId | 좌석 배정/해제 |
+| DELETE | /api/classes/:id/withdraw      | 학생 수강 철회 |
+| POST   | /api/classes/:id/reset-period  | 기간 초기화    |
 
 ### 출결
 
@@ -286,29 +287,29 @@ SMTP_FROM=""
 
 ### 통계
 
-| Method | Endpoint               | 설명                    |
-| ------ | ---------------------- | ----------------------- |
-| GET    | /api/stats/overview    | 전체 통계               |
+| Method | Endpoint               | 설명                              |
+| ------ | ---------------------- | --------------------------------- |
+| GET    | /api/stats/overview    | 전체 통계                         |
 | GET    | /api/stats/class/:id   | 클래스 통계 (휴강/보강 정보 포함) |
-| GET    | /api/stats/student/:id | 학생 통계               |
+| GET    | /api/stats/student/:id | 학생 통계                         |
 
 ### 휴강 신청
 
-| Method | Endpoint                      | 설명              |
-| ------ | ----------------------------- | ----------------- |
-| POST   | /api/cancellation             | 휴강 신청 생성    |
-| GET    | /api/cancellation/my          | 내 휴강 신청 조회 |
+| Method | Endpoint                      | 설명                         |
+| ------ | ----------------------------- | ---------------------------- |
+| POST   | /api/cancellation             | 휴강 신청 생성               |
+| GET    | /api/cancellation/my          | 내 휴강 신청 조회            |
 | GET    | /api/cancellation             | 전체 휴강 신청 조회 (관리자) |
-| PUT    | /api/cancellation/:id/approve | 휴강 신청 승인    |
-| PUT    | /api/cancellation/:id/reject  | 휴강 신청 거절    |
-| DELETE | /api/cancellation/:id         | 휴강 신청 삭제    |
+| PUT    | /api/cancellation/:id/approve | 휴강 신청 승인               |
+| PUT    | /api/cancellation/:id/reject  | 휴강 신청 거절               |
+| DELETE | /api/cancellation/:id         | 휴강 신청 삭제               |
 
 ### 설정
 
-| Method | Endpoint        | 설명         |
-| ------ | --------------- | ------------ |
-| GET    | /api/settings   | 설정 조회    |
-| PUT    | /api/settings   | 설정 업데이트 |
+| Method | Endpoint      | 설명          |
+| ------ | ------------- | ------------- |
+| GET    | /api/settings | 설정 조회     |
+| PUT    | /api/settings | 설정 업데이트 |
 
 ### 프로젝트 구조
 
